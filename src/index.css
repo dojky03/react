@@ -1,0 +1,41 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: rgb(14, 16, 18);
+  color: #f4efef;
+  line-height: 1.5;
+  padding: 20px;
+}
+
+h1, h2, h3, h4 {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+section {
+  margin-bottom: 24px;
+  padding: 16px;
+  background: rgb(104, 102, 102);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
